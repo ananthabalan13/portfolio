@@ -37,7 +37,7 @@ export default function Hero() {
           </div>
           <div className="hero-meta">
             <span>
-              <i className="bi bi-geo-alt" /> Coimbatore, India
+              <i className="bi bi-geo-alt" /> Thoothukudi, India
             </span>
             <span>
               <i className="bi bi-code-slash" /> React · JavaScript · UI
@@ -61,10 +61,6 @@ export default function Hero() {
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
         </div>
-      </div>
-      <div className="hero-bottom container">
-        <span>SCROLL TO EXPLORE</span>
-        <span className="scroll-line" />
       </div>
     </section>
   );

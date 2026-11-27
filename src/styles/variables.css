@@ -25,7 +25,8 @@
   --subheading-font-weight: 600;
   --body-font-weight: 400;
   --container-max-width: 1200px;
-  --section-spacing: clamp(4rem, 8vw, 6.5rem);
+  --section-spacing: clamp(1.5625rem, 1.1458rem + 1.3889vw, 2.8125rem)
+    /*45px - 25px*/;
   --card-padding: 1.5rem;
   --element-spacing: 1rem;
   --card-border-radius: 1rem;

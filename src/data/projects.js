@@ -1,13 +1,20 @@
 const projects = [
   {
     id: 1,
-    title: "Form Validation",
-    description: "A form built with HTML, CSS, and JavaScript that validates user input and displays helpful error messages.",
-    technologies: ["HTML", "CSS", "JavaScript"],
+    title: "TaskFlow Lite",
+    description:
+      "A responsive task management dashboard built with React, featuring complete CRUD operations, task filtering, pagination, dynamic statistics, and weekly progress charts.",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Bootstrap 5",
+      "CSS",
+      "JSON Server",
+      "Recharts"
+    ],
     image: "",
-    liveUrl: "https://formvalidation-3nf45q07o-anantha-balan-s-projects.vercel.app/",
-    githubUrl: "",
-    icon: "bi-ui-checks"
+    liveUrl: "https://taskflow-lite-rust.vercel.app/",
+    icon: "bi-kanban"
   },
   {
     id: 2,
@@ -30,16 +37,6 @@ const projects = [
     icon: "bi-calculator"
   },
   {
-    id: 4,
-    title: "E-commerce Cart",
-    description: "An interactive shopping cart where users can add, remove, and manage products with real-time updates.",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    image: "",
-    liveUrl: "https://ananthabalan13.github.io/shoping-cart-page/",
-    githubUrl: "",
-    icon: "bi-cart3"
-  },
-  {
     id: 5,
     title: "Contact Form Validation",
     description: "A responsive contact form with client-side validation for required fields, email format, query type, and consent.",
@@ -58,7 +55,7 @@ const projects = [
     liveUrl: "https://ananthabalan13.github.io/to-do-app-react/",
     githubUrl: "",
     icon: "bi-list-check"
-  }
+  },
 ];
 
 export default projects;
